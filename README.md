@@ -1,7 +1,18 @@
 ## Loghman Samani
 
-I am a computational biologist with an M.Sc. from the University of Stuttgart. Most of my work revolves around generative modeling for proteins. I am particularly interested in how energy-based and diffusion-based models can be used for structure prediction, de novo protein design, and conformational sampling, especially when they are built to respect the physics of biomolecular systems. More broadly, I care about developing methods that offer mechanistic insight into protein folding and conformational dynamics, rather than treating these as black-box prediction tasks.
+I am a computational biologist, the founder of [Ciya Labs](https://ciyalabs.com) and an independent researcher. I hold an M.Sc. in computational biology from the University of Stuttgart.
 
-I am currently looking for PhD or research positions in computational structural biology, machine learning for molecular science, or related areas. Feel free to reach out.
+My current research is on world models and model-based reinforcement learning for protein engineering. I also work with diffusion models, energy-based models and physics-aware generative models for protein structure prediction and design, and I am interested in how biological neural computation can inform artificial learning systems.
 
-[Website](https://loqmansamani.github.io/) · [Email](mailto:samaniloqman91@gmail.com)
+**Research**
+
+- [BioDreamer](https://biodreamer.ciyalabs.com/): an open-source framework that uses world models to plan biological design, with a focus on multi-step protein design
+- [Theseus](https://theseus.ciyalabs.com/): a line of research on whole brain emulation, asking how much of a mind survives the scan
+
+**Open-source projects**
+
+- [TorchDiff](https://github.com/LoqmanSamani/TorchDiff): diffusion models in PyTorch
+- [CppNet](https://github.com/LoqmanSamani/CppNet): a deep learning library in C++
+- [GRN-Designer](https://github.com/LoqmanSamani/grn-designer): automated design of gene regulatory networks, from my master's thesis
+
+[Website](https://loghmansamani.ciyalabs.com/) · [Email](mailto:loghmansamani@ciyalabs.com)
